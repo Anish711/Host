@@ -1,0 +1,9 @@
+OWNER_ID = 8318798382  # Owner Telegram user ID
+CHAT_LINK = "https://t.me/A1CAM3_1"  # Main chat group
+CHAT_ID = -1003536489094  # Chat group ID
+MAIN_CHANNEL = "https://t.me/+axQ34W9XeQc4OTA1"  # Main channel link
+OFFICIAL_GROUP_LINK = "https://t.me/ShadowNestAPIII"  # Official group link
+AUTHORIZED_PRIVATE_USERS = set()  # Start empty, or preload user IDs
+AUTHORIZED_CHATS = set((-1003575468428,))  # Authorized chat IDs
+ADMIN_IDS = [7922285746]  # Admin user IDs
+BOT_TOKEN = "8489385600:AAHdQIClemanULDKnEeORtWOFnoI-4mBL_A"
